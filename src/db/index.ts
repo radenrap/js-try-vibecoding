@@ -1,0 +1,9 @@
+﻿import { drizzle } from "drizzle-orm/mysql2";
+import mysql from "mysql2/promise";
+import * as schema from "./schema";
+
+const connection = await mysql.createConnection(
+  process.env.DATABASE_URL || "mysql://root@localhost:3306/js_try_vibecoding"
+);
+
+export const db = drizzle(connection, { schema, mode: "default" });

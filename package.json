@@ -1,0 +1,22 @@
+﻿{
+    "name":  "js-try-vibecoding",
+    "module":  "src/index.ts",
+    "type":  "module",
+    "private":  true,
+    "devDependencies":  {
+                            "@types/bun":  "latest",
+                            "drizzle-kit":  "^0.31.10"
+                        },
+    "peerDependencies":  {
+                             "typescript":  "^5"
+                         },
+    "dependencies":  {
+                         "drizzle-orm":  "^0.45.2",
+                         "elysia":  "^1.4.29",
+                         "mysql2":  "^3.22.5"
+                     },
+    "scripts":  {
+                    "dev":  "bun --watch src/index.ts",
+                    "db:push":  "bunx drizzle-kit push"
+                }
+}
